@@ -44,6 +44,14 @@ Play — library.db
 **Total uang keluar sampai Ultra aktif: Rp 46.500 + pajak.** Tagihan penuh baru jatuh
 pada siklus berikutnya.
 
+Rantai buktinya — kasir tiap tahap, halaman Play, dan app Google One — ada di
+[`docs/EVIDENCE.md`](docs/EVIDENCE.md).
+
+| | | |
+|---|---|---|
+| ![Kasir tahap 2](docs/img/01-cashier-stage2.jpg) | ![Kasir tahap 3](docs/img/02-cashier-stage3.jpg) | ![Google One](docs/img/05-google-one-app.jpg) |
+| tahap 2 — add-on → Ultra, Rp 0 | tahap 3 — lepas 30 GB, Rp 0 | tier resolve jadi Ultra |
+
 ---
 
 ## Kenapa ini bisa
@@ -135,13 +143,17 @@ Prosedur lengkap: [`docs/COUNTRY-ID.md`](docs/COUNTRY-ID.md)
 ├── docs/
 │   ├── MECHANISM.md        anatomi item-level replacement + tabel responseCode
 │   ├── COUNTRY-ID.md       menyamakan 4 lapis negara ke Indonesia
-│   └── TROUBLESHOOTING.md  kegagalan yang sudah ditemui di lapangan
+│   ├── TROUBLESHOOTING.md  kegagalan yang sudah ditemui di lapangan
+│   ├── EVIDENCE.md         rantai bukti: kasir, Play, app Google One
+│   └── img/                screenshot tersensor (nama akun & avatar diblur)
 ├── scripts/
 │   ├── requirements.txt
 │   ├── prep_id.py          set SIM props + device_country setelah boot
 │   ├── dump_sub.py         baca isi library.db Play apa adanya
 │   ├── stage2_ultra.py     tahap 2 — addon -> Ultra
 │   └── stage3_strip.py     tahap 3 — lepas 30 GB
+├── tools/
+│   └── make_evidence.py    siapkan screenshot bukti + sensor identitas
 └── LICENSE
 ```
 

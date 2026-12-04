@@ -22,7 +22,11 @@ Formatnya: gejala → sebab → tindakan.
 
 ### "Kami tidak dapat mengubah paket langganan Anda"
 
-**Gejala.** Kasir terbuka lalu langsung tertutup. Dialog di atas app Google One.
+**Gejala.** Kasir terbuka lalu langsung tertutup. Dialog di atas app Google One:
+
+![Tidak dapat mengubah paket](img/06-cannot-change-plan.jpg)
+
+`Kami tidak dapat mengubah paket langganan Anda. Kelola langganan`
 
 **Sebab A.** `replaceFrom` menunjuk item yang tidak ada di langganan.
 Contoh nyata: langganan hanya berisi `g1.30gb`, lalu diminta
