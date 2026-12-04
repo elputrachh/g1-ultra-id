@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# data tertarik dari perangkat
+library.db
+*.db
+*.db-journal
+multiline-ultra-report/
+
+# log sesi
+log-*.txt
+*.log
+
+# modul upstream / biner — jangan ikut repo
+modules/
+*.apk
+frida-server*
+frida-server-*
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
