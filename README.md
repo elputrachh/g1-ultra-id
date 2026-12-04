@@ -143,6 +143,7 @@ Prosedur lengkap: [`docs/COUNTRY-ID.md`](docs/COUNTRY-ID.md)
 ├── docs/
 │   ├── MECHANISM.md        anatomi item-level replacement + tabel responseCode
 │   ├── COUNTRY-ID.md       menyamakan 4 lapis negara ke Indonesia
+│   ├── REPEAT-RUN.md       ulangi seluruh rantai di akun baru, dengan gerbang cek
 │   ├── TROUBLESHOOTING.md  kegagalan yang sudah ditemui di lapangan
 │   ├── EVIDENCE.md         rantai bukti: kasir, Play, app Google One
 │   └── img/                screenshot tersensor (nama akun & avatar diblur)
