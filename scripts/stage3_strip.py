@@ -75,10 +75,19 @@ def main():
             time.sleep(10)
             live = [dump_sub.normalise(d, r) for d, r in dump_sub.rows()]
             for row in live:
-                if row and row["products"] == [M.ULTRA_SKU]:
-                    print("\nBERHASIL: langganan sekarang hanya %s." % M.ULTRA_SKU)
-                    print("  order = %s" % row["orderId"])
-                    return 0
+                if not row:
+                    continue
+                # Play TIDAK membuang g1.30gb dari productIds pada saat pembayaran;
+                # item itu baru dicabut pada tanggal siklus berikutnya. Yang berubah
+                # sekarang adalah doc_id: suffix-nya pindah ke item yang jadi utama.
+                if row["doc_id"].rsplit(":", 1)[-1] != M.ULTRA_SKU:
+                    continue
+                print("\nBERHASIL: %s sudah jadi item utama langganan." % M.ULTRA_SKU)
+                print("  doc_id   = %s" % row["doc_id"])
+                print("  products = %s (30 GB berakhir di siklus berikutnya)"
+                      % ",".join(row["products"]))
+                print("  order    = %s" % row["orderId"])
+                return 0
 
         print("\nJendela tunggu habis. Cek dengan dump_sub.py kalau sudah membayar.")
         print("Ingat: 30 GB tetap tercantum sampai tanggal siklus berikutnya.")
